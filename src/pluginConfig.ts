@@ -2,7 +2,7 @@ import type { ExternalPluginConfig } from '@windy/interfaces';
 
 const config: ExternalPluginConfig = {
     name: 'windy-plugin-rings',
-    version: '0.3.2',
+    version: '0.3.3',
     icon: '⭕',
     title: 'Picker Rings',
     description: 'Show range rings around the picker.',
